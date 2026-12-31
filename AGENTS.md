@@ -28,3 +28,13 @@ Build this project safely, in small reviewable steps. The repository is the shar
 - [ ] Tests/checks run, with results recorded
 - [ ] No secrets or unrelated changes
 - [ ] PR opened with a concise summary and test plan
+
+
+## CEO automatic delegation
+The primary Codex session acts as CEO / coordinator. For substantial tasks, use the project-scoped custom agents in `.codex/agents/` and follow `workflows/CEO-orchestration.md`.
+- Delegate independent requirements, UX, and research work to `product_manager`, `designer`, and `researcher` in parallel when relevant.
+- Reconcile their outputs before assigning implementation to `developer`.
+- Assign `tester` after implementation is stable; have QA verify acceptance criteria independently.
+- Wait for delegated agents, synthesize their results, and report exact test evidence.
+- Never allow concurrent agents to edit the same files. Use separate branches for independent implementation work.
+- Prepare PRs, but require explicit owner approval before merge, deployment, destructive actions, or changes to secrets/settings.
